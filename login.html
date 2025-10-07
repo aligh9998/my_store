@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تسجيل الدخول - المتجر</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2 id="form-title">تسجيل الدخول</h2>
+
+    <form id="login-form" class="form active">
+      <input type="text" placeholder="اسم المستخدم" required />
+      <input type="password" placeholder="كلمة المرور" required />
+      <button type="submit">دخول</button>
+      <p class="switch">ليس لديك حساب؟ <a href="#" id="show-register">إنشاء حساب</a></p>
+    </form>
+
+    <form id="register-form" class="form">
+      <input type="text" placeholder="اسم المستخدم" required />
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <input type="password" placeholder="كلمة المرور" required />
+      <button type="submit">إنشاء حساب</button>
+      <p class="switch">لديك حساب بالفعل؟ <a href="#" id="show-login">تسجيل الدخول</a></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

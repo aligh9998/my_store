@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المتجر الإلكتروني</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="store-container">
+    <h1>مرحبًا بك في المتجر الإلكتروني 👋</h1>
+    <p id="welcome"></p>
+    <button id="logout-btn">تسجيل الخروج</button>
+
+    <div class="products">
+      <div class="product">
+        <img src="https://via.placeholder.com/150" alt="منتج 1">
+        <h3>منتج 1</h3>
+        <p>السعر: $10</p>
+        <button>أضف إلى السلة</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/150" alt="منتج 2">
+        <h3>منتج 2</h3>
+        <p>السعر: $15</p>
+        <button>أضف إلى السلة</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const user = localStorage.getItem("loggedInUser");
+    const welcomeText = document.getElementById("welcome");
+    const logoutBtn = document.getElementById("logout-btn");
+
+    if (!user) {
+      // إن لم يكن المستخدم مسجلاً الدخول نعيده لصفحة الدخول
+      window.location.href = "login.html";
+    } else {
+      welcomeText.textContent = "مرحبًا، " + user + "!";
+    }
+
+    logoutBtn.addEventListener("click", () => {
+      localStorage.removeItem("loggedInUser");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>
